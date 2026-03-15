@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.production
+.env*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Voice agent Python
+voice-agent/.env
+voice-agent/__pycache__/
+voice-agent/*.pyc
+voice-agent/.venv/
+voice-agent/venv/
+voice-agent/*.egg-info/
+
+# Python general
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Render
+.render/
