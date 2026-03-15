@@ -45,6 +45,8 @@ startScheduler();
 const allowedOrigins = [
     'http://localhost:3000',
     'http://localhost:5173',
+    'https://nexaserv-frontend.vercel.app',
+    'https://nexaserv-frontend-git-main-rakesh-h-cs-projects.vercel.app',
     process.env.CLIENT_URL
 ].filter(Boolean);
 
